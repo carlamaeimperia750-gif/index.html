@@ -4,7 +4,11 @@
   <meta charset="UTF-8">
   <title>My Website</title>
 </head>
+<footer>
+    <p>&copy; 2025 My Website. All rights reserved.</p>
+</body>
 <body>
   <h1>Welcome to our Homepage!</h1>
 </body>
+</footer>
 </html>
