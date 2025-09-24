@@ -4,11 +4,19 @@
   <meta charset="UTF-8">
   <title>My Website</title>
 </head>
-<footer>
-    <p>&copy; 2025 My Website. All rights reserved.</p>
-</body>
 <body>
-  <h1>Welcome to our Homepage!</h1>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <h1>Welcome to our Awesome & Cool Homepage!</h1>
+
+  <footer>
+    <p>&copy; 2025 My Website. All rights reserved.</p>
+  </footer>
 </body>
-</footer>
 </html>
